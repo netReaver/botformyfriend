@@ -17,7 +17,7 @@ async def start(message: Message):
             [
                 InlineKeyboardButton(
                     text="🌹 Открыть для тебя",
-                    web_app=WebAppInfo(url="https://example.com")
+                    web_app=WebAppInfo(url="https://netreaver.github.io/botformyfriend/")
                 )
             ]
         ]
